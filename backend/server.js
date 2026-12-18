@@ -12,8 +12,8 @@ const siteInfo = {
   legalName: 'fluxor',
   website: 'https://fluxor-me.com',
   supportEmail: 'fluxorme@gmail.com',
-  supportPhone: '+971547963377',
-  address: 'Shams Business Center, Media City Free Zone, Al Messaned, Sharjah UAE',
+  supportPhone: 'Available on request',
+  address: 'Not publicly listed',
   pages: ['Home', 'About', 'Privacy Policy', 'Contact'],
 };
 
@@ -129,8 +129,8 @@ const privacyPolicy = {
       title: '12. Contact Us',
       paragraphs: [
         'If you have any questions, please contact us using the details below.',
-        'Address: Shams Business Center, Media City Free Zone, Al Messaned, Sharjah UAE',
-        'Phone: +971547963377',
+        'Address: Not publicly listed',
+        'Phone: Available on request',
         'Email: fluxorme@gmail.com',
       ],
     },

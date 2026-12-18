@@ -35,7 +35,7 @@ This project is a lightweight full-stack website for fluxor, created to provide 
 
 ## Notes
 
-- Contact address used in the template: Shams Business Center, Media City Free Zone, Al Messaned, Sharjah UAE
-- Contact phone used in the template: +971547963377
+- Contact address: Not publicly listed
+- Contact phone: Available on request
 - Contact email used in the template: `fluxorme@gmail.com`
 - Review the legal text before production use.

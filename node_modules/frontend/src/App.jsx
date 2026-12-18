@@ -5,8 +5,8 @@ const API_URL = import.meta.env.VITE_API_URL || '/api';
 
 const contactDetails = {
   email: 'fluxorme@gmail.com',
-  phone: '+971547963377',
-  address: 'Shams Business Center, Media City Free Zone, Al Messaned, Sharjah UAE',
+  phone: 'Available on request',
+  address: 'Not publicly listed',
 };
 
 const navigation = [

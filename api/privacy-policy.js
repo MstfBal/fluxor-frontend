@@ -112,8 +112,8 @@ const privacyPolicy = {
       paragraphs: [
         'If you have questions about this privacy policy, please contact us at:',
         'Email: fluxorme@gmail.com',
-        'Phone: +971547963377',
-        'Address: Shams Business Center, Media City Free Zone, Al Messaned, Sharjah UAE',
+        'Phone: Available on request',
+        'Address: Not publicly listed',
       ],
     },
   ],
